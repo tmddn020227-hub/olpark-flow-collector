@@ -601,3 +601,4 @@
 {"ts":1797919991813,"kst":"2026-12-22T15:13:11","parkingSum":1527,"temp":6.8,"precip":0,"roadAvg":null,"gateRoads":null,"crowd":null,"jamsilAvail":null}
 {"ts":1797924480767,"kst":"2026-12-22T16:28:00","parkingSum":1470,"temp":6.2,"precip":0,"roadAvg":null,"gateRoads":null,"crowd":null,"jamsilAvail":null}
 {"ts":1797928063152,"kst":"2026-12-22T17:27:43","parkingSum":1326,"temp":4.7,"precip":0,"roadAvg":null,"gateRoads":null,"crowd":null,"jamsilAvail":null}
+{"ts":1797931090758,"kst":"2026-12-22T18:18:10","parkingSum":1244,"temp":3.9,"precip":0,"roadAvg":{"spd":20,"idx":"서행"},"gateRoads":{"north2":{"spd":24.8,"idx":"서행"},"east2":{"spd":18.3,"idx":"서행"},"south2":{"spd":22.1,"idx":"서행"},"west":{"spd":21,"idx":"서행"}},"crowd":{"lvl":"여유","min":8000,"max":8500,"age1020":24.3,"age4060":48.2},"jamsilAvail":66}
